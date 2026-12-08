@@ -2,7 +2,7 @@
 
 This archive contains aggregate measurements for Montréal Weather and Exchange Rate. Each forecasting model used a 96-step input to predict 48 or 96 steps. The experiment covered three models (DLinear, FreTS and PatchTST) and three training seeds.
 
-On Montréal Weather with DLinear and a 48-step horizon, mean MSE over three seeds at target MAP 0.05 was 23.31 for TSFAdv under our evaluation protocol, 23.63 for our TCA adaptation, and 26.62 for MI-SDPA. Clean MSE was 23.20. [Per-seed measurements](supplement/weather_dlinear_h48.csv) · [Protocol and method differences](supplement/weather_comparison.md)
+On Montréal Weather with DLinear and a 48-step horizon, mean MSE over three seeds at target MAP 0.05 was 23.31 for TSFAdv under our evaluation protocol, 23.97 for TCA, and 26.62 for MI-SDPA. Clean MSE was 23.20. [Per-seed measurements](supplement/weather_dlinear_h48.csv) · [Evaluation protocol](supplement/weather_comparison.md)
 
 Run the following command with Python 3.8 or later. It reads the accompanying CSV files and prints the numerical results for Tables 1–2 and Figures 2–4. It uses the Python standard library and requires no network access.
 
@@ -43,6 +43,6 @@ The supplement directory contains a pre-submission paired comparison on Weather 
 
 ## Supplemental comparisons
 
-The two added baselines cover Weather / DLinear / H48 and three seeds. The data sheet gives their evaluation references, implementation differences, measured MAP and original-unit MSE. [Weather comparison](supplement/weather_comparison.md)
+The two added baselines cover Weather / DLinear / H48 and three seeds. The data sheet gives the model access and reference used by each method, measured MAP and original-unit MSE. [Weather comparison](supplement/weather_comparison.md)
 
 The distortion table summarizes the window peaks and MAPD of the six original Table 1 methods across all 36 setting–seed pairs. [Table 1 distortion](supplement/table1_distortion.md)

@@ -8,12 +8,10 @@ The supplemental comparison covers one setting from Table 1. All methods were sc
 | --- | ---: | ---: |
 | Clean | 23.196708 | 0.246486 |
 | TSFAdv (local protocol) | 23.309177 | 0.232055 |
-| TCA adaptation | 23.625572 | 0.209014 |
+| TCA (Algorithm 1) | 23.966340 | 0.243358 |
 | MI-SDPA | 26.621032 | 0.334870 |
 
-The CSV uses the short labels TSFAdv and TCA for this TSFAdv evaluation and our TCA adaptation.
-
 - TSFAdv uses black-box access. Its local evaluation uses the clean forecast as the reference for generating inputs. Han et al. report DTW and SME under a query budget. Here the reported outcome is MSE at matched MAP. [Han et al., ICML 2026](https://proceedings.mlr.press/v306/han26d.html)
-- TCA uses white-box access and observed future values, as does MI-SDPA in the reported benchmark. Algorithm 1 in Shen and Li checks the same candidate in both comparisons. The local adaptation applies its second check to the sequence accepted or substituted by the first. The paper evaluates different datasets and forecasting models. These rows document the local adaptation. [Shen and Li, ESWA 2025](https://doi.org/10.1016/j.eswa.2024.125950)
+- We evaluated TCA following Algorithm 1 of Shen and Li under the same local MAP and MSE protocol. TCA and MI-SDPA both used white-box access and observed future values. [Shen and Li, ESWA 2025](https://doi.org/10.1016/j.eswa.2024.125950)
 
 From the archive root, run `python3 supplement/summarize_weather.py` to print all nine methods.
